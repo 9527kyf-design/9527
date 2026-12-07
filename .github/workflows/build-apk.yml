@@ -19,7 +19,7 @@ jobs:
 
       - name: Unpack Android project
         run: |
-          unzip -q NodeManagerAndroid_v0.2.1_source.zip -d project
+          unzip -q NodeManagerAndroid_v0.2.2_source.zip -d project
           test -f project/settings.gradle.kts
 
       - name: Set up Java
